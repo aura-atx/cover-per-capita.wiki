@@ -4,7 +4,7 @@ This page aims at collecting information about the workflow of evaluating and cr
 
 ### Format 
 
-Use GeoJSON or GeoPackage <http://switchfromshapefile.org/>
+Use GeoJSON (or maybe GeoPackage ❓) (<http://switchfromshapefile.org/>)
 
 ### Source
 
