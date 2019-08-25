@@ -31,4 +31,6 @@ Cover what makes the rest of the data set good or bad, and explain why.
 
 ### Sample data
 
-Provided a sample of the data with at least one full entry.
+Provide a sample of the data with at least one full entry.
+
+Try to always focus on the same building to simplify the comparison between the data sets. In our case we are focusing on the Sabina property, 3400 Harmon Avenue, Austin, TX, 78705.
